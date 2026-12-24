@@ -1,0 +1,69 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# C extensions
+*.so
+
+# Virtual environments & uv / packaging
+.venv/
+venv/
+ENV/
+env/
+.uv/
+*.egg-info/
+.eggs/
+dist/
+build/
+develop-eggs/
+.installed.cfg
+*.manifest
+*.spec
+
+# Testing, coverage & linters/type-checkers
+.pytest_cache/
+.coverage
+coverage.xml
+*.cover
+.mypy_cache/
+.ruff_cache/
+.hypothesis/
+htmlcov/
+
+# Environment variables & secrets (commit .env.example instead)
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# Node / React / Vite
+node_modules/
+dist-ssr/
+*.local
+.eslintcache
+
+# Logs & databases
+*.log
+*.sqlite
+*.sqlite3
+*.db
+
+# IDEs & editors
+.vscode/
+!.vscode/settings.json
+!.vscode/tasks.json
+!.vscode/launch.json
+.idea/
+*.swp
+*.swo
+*~
+
+# OS generated files
+.DS_Store
+.DS_Store?
+._*
+Thumbs.db
+ehthumbs.db
+Desktop.ini
